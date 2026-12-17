@@ -1,0 +1,6 @@
+{
+  "name": "AI Call Assistant",
+  "description": "Real-time voice call assistant powered by Gemini Live API that answers calls, speaks in Hindi, English, or Hinglish, and displays a live transcript.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
